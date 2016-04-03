@@ -15,3 +15,7 @@ To force an update of your sitemap, use `./hm.php sitemap`.
 You can list current modules with `./hm.php units`, you can enable or disable it using `./hm.php disable|enable <unitname>`
 
 > The functions `./hm.php install <unitname>` and `./hm.php remove <unitname>` are not implemented yet
+
+## Emergency breakdown/ Maint toggle
+
+To disable the complete site, you can use `./hm.php service`. To enable it, run the command again.
