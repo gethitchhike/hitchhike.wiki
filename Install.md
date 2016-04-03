@@ -18,6 +18,9 @@ chmod +x ./hm.php
 ./hm.php update
 ./hm.php init
 ```
- Congratulations! Hitchhike is installed! 
+Congratulations! Hitchhike is installed! 
 
+## Use Hitchhike
+
+See [Usage](https://github.com/gethitchhike/hitchhike/wiki/Usage) for more details.
 
