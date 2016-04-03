@@ -1,6 +1,6 @@
 # Hitchhike installation
 
-The installation of hitchhike is flawlessly easy. You will need [composer](https://getcomposer.org/) to manage the third party libraries. A usage without composer is not planned.
+The installation of hitchhike is flawlessly easy. You will need git for updates and [composer](https://getcomposer.org/) to manage the third party libraries. A usage without composer is not planned.
 
 **Attention:** Make sure your the permissions of the folder are correct, e. g. the webserver process can create files. 
 
