@@ -4,3 +4,16 @@
 
 - https://getcomposer.org
 - https://git-scm.com/
+
+# Steps
+
+1. Toggle service mode
+1. Update composer dependencies
+1. Enable all disabled units
+1. Get fresh source code
+1. Check for updates for all units from the repository
+1. Install updates, if any
+1. Disable previous enable plugins 
+1. Toggle service mode
+
+
