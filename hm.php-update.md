@@ -5,7 +5,7 @@
 - https://getcomposer.org
 - https://git-scm.com/
 
-# Steps
+# Steps (just for understanding)
 
 1. Toggle service mode
 1. Update composer dependencies
