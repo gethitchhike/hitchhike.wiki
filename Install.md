@@ -22,5 +22,5 @@ Congratulations! Hitchhike is installed!
 
 ## Use Hitchhike
 
-See [Usage](https://github.com/gethitchhike/hitchhike/wiki/Usage) for more details.
+Edit `content/blog.json` for your needs.
 
