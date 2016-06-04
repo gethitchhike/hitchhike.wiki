@@ -4,6 +4,7 @@ The installation of hitchhike is flawlessly easy. You will need git for updates 
 
 **Attention:** Make sure your the permissions of the folder are correct, e. g. the webserver process can create files. 
 
+Before installing, check if your environment meets the [requirements](https://github.com/gethitchhike/hitchhike/wiki/Requirements).
 ## Get the sourcecode
 
 ```
