@@ -13,9 +13,10 @@ cd hitchhike/
 
 ## Install libraries & init your blog
 
+Hitchhike will automatically update dependencies and needed units. Also, your blog will be initalized with a default configuration.
+
 ```
 chmod +x ./hm.php
-./hm.php update
 ./hm.php init
 ```
 Congratulations! Hitchhike is installed! 
@@ -24,3 +25,6 @@ Congratulations! Hitchhike is installed!
 
 Edit `content/blog.json` for your needs.
 
+## Secure your data
+
+Depending on your webserver, secure the `./content/` folder with preventing direct file access from outside. 
