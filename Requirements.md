@@ -1,0 +1,1 @@
+Hitchhike requires at least PHP7 to allow units to use PHP7 features, like `type hints`. Versions lower than PHP 7.0.0 are not supported.
